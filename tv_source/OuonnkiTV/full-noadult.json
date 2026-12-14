@@ -62,5 +62,13 @@
     "detailUrl": "https://caiji.moduapi.cc/api.php/provide/vod",
     "timeout": 5000,
     "isEnabled": true
+  },
+  {
+    "id": "www-ryzyw-com",
+    "name": "如意资源",
+    "url": "https://cj.rycjapi.com/api.php/provide/vod",
+    "detailUrl": "https://cj.rycjapi.com/api.php/provide/vod",
+    "timeout": 5000,
+    "isEnabled": true
   }
 ]
